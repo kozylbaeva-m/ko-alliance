@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "Bebas Neue Book";
+  src: url("../fonts/BebasNeueBook.woff2") format("woff2"),
+    url("../fonts/BebasNeueBook.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans", Arial, sans-serif;
+  color: #292d33;
+}
+
+.kunteynir {
+  max-width: 92rem;
+  margin: auto;
+  padding: 0 15px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  height: 5.875rem;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  border-bottom: 1px solid rgba(235, 235, 240, 0.2);
+  background: transparent;
+  transition: background-color 0.2s, height 0.2s, color 0.2s;
+}
+
+.navbar-light {
+  height: 4.5rem;
+  color: #292d33;
+  background: #fff;
+  border-bottom-color: #ebebf0;
+}
+
+.header-logo {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 2.25rem;
+  border-right: 1px solid rgba(235, 235, 240, 0.2);
+}
+
+.logo-svg {
+  width: 10.3125rem;
+  height: 2.8125rem;
+}
+
+.logo-dark {
+  display: none;
+}
+
+.navbar-light .logo-light {
+  display: none;
+}
+
+.navbar-light .logo-dark {
+  display: block;
+}
+
+.header-nav {
+  height: 100%;
+  flex-basis: 100%;
+  display: flex;
+  align-items: center;
+  gap: 3.125rem;
+  margin: 0;
+  padding: 0 0 0 3.125rem;
+  list-style: none;
+}
+
+.header-nav-item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.header-nav-link,
+.header-phone-link {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 160%;
+}
+
+.header-phone {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-right: 3.125rem;
+}
+
+.phone-icon {
+  fill: #5c8ee6;
+}
+
+.button {
+  border: none;
+  color: #fff;
+  background: #5c8ee5;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 160%;
+  cursor: pointer;
+}
+
+.header-button {
+  height: 100%;
+  flex-shrink: 0;
+  padding: 1.5625rem 3.3125rem;
+}
+
+.header-image-f {
+  position: relative;
+  min-height: 50.25rem;
+  background: url("../img/header-bg.jpg") center / cover no-repeat;
+  color: #fff;
+}
+
+.header-image-f::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(41, 45, 51, 0.75);
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 9.375rem;
+}
+
+.seporator {
+  width: 9.375rem;
+  height: 0.125rem;
+  background: #5c8ee6;
+}
+
+.header-title {
+  max-width: 73.75rem;
+  margin: 1.875rem 0;
+  font-family: "Bebas Neue Book";
+  font-size: 5rem;
+  line-height: 120%;
+  letter-spacing: 0.0344rem;
+}
+
+.header-text {
+  max-width: 45rem;
+  margin: 0 0 3.25rem;
+  font-size: 1rem;
+  line-height: 160%;
+}
+
+.bts-main {
+  padding: 1.5625rem 3.75rem;
+}
+
+.header-features {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 10.5rem;
+  margin: 6.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: #fff;
+}
+
+.header-features-item {
+  width: 20%;
+  height: auto;
+  padding: 1.875rem 3rem 0.8125rem;
+  border: 1px solid rgba(235, 235, 240, 0.2);
+}
+
+.header-features-text {
+  max-width: 11.75rem;
+  font-size: 1rem;
+  line-height: 160%;
+}
+
+.section {
+  margin: 9.375rem 0 8.0625rem;
+}
+
+.section-title {
+  margin: 1.875rem 0 1.9rem;
+  font-family: "Bebas Neue Book";
+  font-size: 3.75rem;
+  line-height: 120%;
+  letter-spacing: 0.4px;
+  color: #292d33;
+}
+
+.steps {
+  display: flex;
+  gap: 1.875rem;
+  margin: 1.125rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps-item {
+  flex: 1 1 0;
+  height: auto;
+}
+
+.steps-num {
+  display: flex;
+  align-items: center;
+  font-family: "Bebas Neue Book";
+  font-size: 3rem;
+  line-height: 120%;
+  color: #5c8ee6;
+}
+
+.steps-num::after {
+  content: "";
+  width: 60%;
+  height: 1px;
+  margin: -0.3125rem 0 0 1.875rem;
+  background: #ebebf0;
+}
+
+.steps-title {
+  max-width: 18.75rem;
+  margin: 1.875rem 0 0.625rem;
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 160%;
+  color: #292d33;
+}
+
+.steps-text {
+  color: #828a99;
+  font-size: 1rem;
+  line-height: 160%;
+}
+
+.bts-link {
+  color: #5c8ee6;
+  text-decoration: none;
+  border-bottom: 1px solid #5c8ee6;
+}
+
