@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap");
+
 @font-face {
   font-family: "Bebas Neue Book";
   src: url("../fonts/BebasNeueBook.woff2") format("woff2"),
@@ -259,5 +261,102 @@ body {
   color: #5c8ee6;
   text-decoration: none;
   border-bottom: 1px solid #5c8ee6;
+}
+
+@media (min-width: 1200px) and (max-width: 1920px) {
+  .header-nav {
+    gap: 2.5%;
+  }
+
+  .header-nav-item,
+  .header-phone-link {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1850px) {
+  html {
+    font-size: 14px;
+  }
+
+  .header-nav {
+    gap: 2%;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1550px) {
+  .header-nav {
+    padding-left: 1rem;
+  }
+
+  .header-title {
+    font-size: 4.5rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1460px) {
+  html {
+    font-size: 13px;
+  }
+
+  .header-logo {
+    padding: 0 1rem;
+  }
+
+  .logo-svg {
+    max-width: 6rem;
+  }
+
+  .header-nav {
+    gap: 1rem;
+  }
+
+  .header-phone {
+    gap: 0.3rem;
+    margin-right: 2rem;
+  }
+
+  .steps-num::after {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1350px) {
+  .kunteynir {
+    max-width: 80rem;
+  }
+
+  .header-button {
+    padding: 1rem 2.2rem;
+  }
+
+  .header-nav,
+  .header-nav-link,
+  .header-phone-link {
+    font-size: 0.75rem;
+  }
+
+  .header-title {
+    max-width: 90%;
+    font-size: 4rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1200px) {
+  .kunteynir {
+    max-width: 70rem;
+  }
+
+  .header-nav {
+    gap: 0.75rem;
+  }
+
+  .header-phone {
+    margin-right: 1rem;
+  }
+
+  .header-button {
+    padding-inline: 1.5rem;
+  }
 }
 
