@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     menuIsOpen = true;
     mobileMenu.classList.add("is-open");
-    mobileMenu.setAttribute("aria-hidden", "false");
+    mobileMenu.removeAttribute("inert");
     menuToggle.classList.add("close-menu");
     menuToggle.setAttribute("aria-expanded", "true");
     menuToggle.setAttribute("aria-label", "Закрыть меню");
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const closeMenu = (event) => {
     menuIsOpen = false;
     mobileMenu.classList.remove("is-open");
-    mobileMenu.setAttribute("aria-hidden", "true");
+    mobileMenu.setAttribute("inert", "");
     menuToggle.classList.remove("close-menu");
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "Открыть меню");

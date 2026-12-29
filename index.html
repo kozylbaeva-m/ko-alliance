@@ -1,14 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
     <title>Aliance Production</title>
   </head>
   <body class="front-page">
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu" id="mobile-menu" inert>
       <ul class="mobile-menu-nav">
         <li class="mobile-menu-item">
           <a href="#" class="mobile-menu-link">О компании</a>
@@ -34,9 +34,9 @@
         <li class="mobile-menu-item"><a href="#" class="mobile-menu-link">Новости</a></li>
         <li class="mobile-menu-item"><a href="#" class="mobile-menu-link">Контакты</a></li>
       </ul>
-      <a href="tel:+74996861014" class="mobile-phone">+7 (499) 686-10-14</a>
+      <a href="tel:+74996861014" class="mobile-phone">+7&nbsp;(499)&nbsp;686&#8209;10&#8209;14</a>
     </div>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Основная навигация">
       <button class="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
         <span class="mobile-menu-line"></span>
         <span class="mobile-menu-line"></span>
@@ -61,7 +61,7 @@
         <svg class="phone-icon" width="24" height="24">
           <use href="img/sprite.svg#phone"></use>
         </svg>
-        <a href="tel:+74996861014" class="header-phone-link">+7 (499) 686-10-14</a>
+        <a href="tel:+74996861014" class="header-phone-link">+7&nbsp;(499)&nbsp;686&#8209;10&#8209;14</a>
       </div>
       <button class="header-button button" type="button">
         Получить консультацию
@@ -106,10 +106,10 @@
               <p class="header-features-text">Оперативное производство</p>
             </li>
         </ul>
-          <div class="slider-bts" aria-label="Навигация по преимуществам">
+          <nav class="slider-bts" aria-label="Навигация по преимуществам">
             <button class="slider-bts-prev" type="button" aria-label="Предыдущее преимущество">&larr;</button>
             <button class="slider-bts-next" type="button" aria-label="Следующее преимущество">&rarr;</button>
-          </div>
+          </nav>
         </div>
       </div>
     </header>
@@ -142,7 +142,7 @@
               <p class="steps-text">В частности, экономическая повестка сегодняшнего дня говорит о возможностях приоритизации разума над эмоциями.</p>
             </li>
         </ol>
-          <div class="sl-bts primary-bts-inner" aria-label="Навигация по этапам">
+          <nav class="sl-bts primary-bts-inner" aria-label="Навигация по этапам">
             <button class="sl-bts-prev primary-bts-prev" type="button" aria-label="Предыдущий этап">
               <svg class="icon-svg" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true">
                 <path d="M11 4 5 10l6 6M5 10h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -153,7 +153,7 @@
                 <path d="m19 4 6 6-6 6M25 10H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
-          </div>
+          </nav>
         </div>
       </div>
     </section>

@@ -21,6 +21,18 @@ body {
   margin: 0;
   font-family: "Noto Sans", Arial, sans-serif;
   color: #292d33;
+  overflow-x: hidden;
+}
+
+.header-title,
+.header-text,
+.header-features-text,
+.section-title,
+.steps-title,
+.steps-text,
+.mobile-menu-link,
+.mobile-submenu-link {
+  overflow-wrap: anywhere;
 }
 
 .kunteynir {
