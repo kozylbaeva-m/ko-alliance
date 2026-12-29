@@ -7,7 +7,40 @@
     <title>Aliance Production</title>
   </head>
   <body class="front-page">
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul class="mobile-menu-nav">
+        <li class="mobile-menu-item">
+          <a href="#" class="mobile-menu-link">О компании</a>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#" class="mobile-menu-link">Контрактное производство</a>
+          <ul class="mobile-submenu">
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Автомобильная химия</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Бытовая химия</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Дезинфицирующие средства</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Пищевые аэрозоли</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Косметическая продукция</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Краски аэрозольные</a></li>
+          </ul>
+        </li>
+        <li class="mobile-menu-item">
+          <a href="#" class="mobile-menu-link">Собственные торговые марки</a>
+          <ul class="mobile-submenu">
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Автохимия AG-Tech</a></li>
+            <li class="mobile-submenu-item"><a href="#" class="mobile-submenu-link">Автохимия AP</a></li>
+          </ul>
+        </li>
+        <li class="mobile-menu-item"><a href="#" class="mobile-menu-link">Новости</a></li>
+        <li class="mobile-menu-item"><a href="#" class="mobile-menu-link">Контакты</a></li>
+      </ul>
+      <a href="tel:+74996861014" class="mobile-phone">+7 (499) 686-10-14</a>
+    </div>
     <nav class="navbar">
+      <button class="mobile-menu-toggle" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="mobile-menu-line"></span>
+        <span class="mobile-menu-line"></span>
+        <span class="mobile-menu-line"></span>
+      </button>
       <a href="index.html" class="header-logo" aria-label="Aliance Production">
         <svg class="logo-svg logo-light">
           <use href="img/sprite.svg#logo-light"></use>
