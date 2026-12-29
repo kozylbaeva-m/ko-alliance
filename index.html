@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css" />
     <title>Aliance Production</title>
   </head>
@@ -82,28 +83,34 @@
           <button class="button bts-main" type="button">Подробнее о компании</button>
         </div>
 
-        <ul class="header-features">
-            <li class="header-features-item">
+        <div class="swiper sw">
+        <ul class="swiper-wrapper header-features">
+            <li class="swiper-slide header-features-item">
               <svg class="icon-svg" width="36" height="36"><use href="img/sprite.svg#time"></use></svg>
               <p class="header-features-text">Непрерывная работа c&nbsp;2017 года</p>
             </li>
-            <li class="header-features-item">
+            <li class="swiper-slide header-features-item">
               <svg class="icon-svg" width="36" height="36"><use href="img/sprite.svg#certificate"></use></svg>
               <p class="header-features-text">Вся продукция сертифицирована</p>
             </li>
-            <li class="header-features-item">
+            <li class="swiper-slide header-features-item">
               <svg class="icon-svg" width="36" height="36"><use href="img/sprite.svg#control"></use></svg>
               <p class="header-features-text">Контроль качества на&nbsp;всех этапах</p>
             </li>
-            <li class="header-features-item">
+            <li class="swiper-slide header-features-item">
               <svg class="icon-svg" width="36" height="36"><use href="img/sprite.svg#delivery"></use></svg>
               <p class="header-features-text">Возможны поставки по&nbsp;всей России</p>
             </li>
-            <li class="header-features-item">
+            <li class="swiper-slide header-features-item">
               <svg class="icon-svg" width="36" height="36"><use href="img/sprite.svg#speed"></use></svg>
               <p class="header-features-text">Оперативное производство</p>
             </li>
         </ul>
+          <div class="slider-bts" aria-label="Навигация по преимуществам">
+            <button class="slider-bts-prev" type="button" aria-label="Предыдущее преимущество">&larr;</button>
+            <button class="slider-bts-next" type="button" aria-label="Следующее преимущество">&rarr;</button>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -111,32 +118,47 @@
       <div class="kunteynir">
         <div class="seporator"></div>
         <h2 class="section-title">схема работы</h2>
-        <ol class="steps">
-            <li class="steps-item">
+        <div class="swiper ssw">
+        <ol class="swiper-wrapper steps">
+            <li class="swiper-slide steps-item">
               <span class="steps-num">01</span>
               <h3 class="steps-title">Знакомство</h3>
               <p class="steps-text">Безусловно, сплочённость команды профессионалов позволяет оценить значение форм воздействия.</p>
               <a href="#" class="bts-link">Оставить заявку</a>
             </li>
-            <li class="steps-item">
+            <li class="swiper-slide steps-item">
               <span class="steps-num">02</span>
               <h3 class="steps-title">Заключение договора</h3>
               <p class="steps-text">Лишь интерактивные прототипы призваны к&nbsp;ответу.</p>
             </li>
-            <li class="steps-item">
+            <li class="swiper-slide steps-item">
               <span class="steps-num">03</span>
               <h3 class="steps-title">Производство</h3>
               <p class="steps-text">А&nbsp;также стремящиеся вытеснить традиционное производство, нанотехнологии функционально разнесены на&nbsp;независимые элементы.</p>
             </li>
-            <li class="steps-item">
+            <li class="swiper-slide steps-item">
               <span class="steps-num">04</span>
               <h3 class="steps-title">Доставка</h3>
               <p class="steps-text">В частности, экономическая повестка сегодняшнего дня говорит о возможностях приоритизации разума над эмоциями.</p>
             </li>
         </ol>
+          <div class="sl-bts primary-bts-inner" aria-label="Навигация по этапам">
+            <button class="sl-bts-prev primary-bts-prev" type="button" aria-label="Предыдущий этап">
+              <svg class="icon-svg" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true">
+                <path d="M11 4 5 10l6 6M5 10h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button class="sl-bts-next primary-bts-next" type="button" aria-label="Следующий этап">
+              <svg class="icon-svg" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true">
+                <path d="m19 4 6 6-6 6M25 10H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

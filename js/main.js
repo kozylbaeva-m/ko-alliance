@@ -72,5 +72,63 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("scroll", updateNavbar);
+
+  if (typeof Swiper !== "undefined") {
+    new Swiper(".sw", {
+      loop: true,
+      speed: 400,
+      navigation: {
+        nextEl: ".slider-bts-next",
+        prevEl: ".slider-bts-prev",
+      },
+      slidesPerView: 1,
+      breakpoints: {
+        375: {
+          slidesPerView: 2,
+          centeredSlides: false,
+          spaceBetween: 0,
+        },
+        769: {
+          slidesPerView: 3,
+        },
+        1024: {
+          slidesPerView: 4,
+        },
+        1201: {
+          slidesPerView: 5,
+        },
+      },
+    });
+
+    new Swiper(".ssw", {
+      loop: true,
+      speed: 400,
+      navigation: {
+        nextEl: ".sl-bts-next",
+        prevEl: ".sl-bts-prev",
+      },
+      slidesPerView: 1,
+      breakpoints: {
+        375: {
+          slidesPerView: 1.5,
+        },
+        576: {
+          slidesPerView: 2,
+        },
+        769: {
+          slidesPerView: 3,
+        },
+        1201: {
+          slidesPerView: 4,
+          spaceBetween: 5,
+        },
+        1461: {
+          slidesPerView: 4,
+          spaceBetween: -125,
+        },
+      },
+    });
+  }
+
   updateNavbar();
 });
